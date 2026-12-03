@@ -676,4 +676,6 @@ public:
 	int queryAllHKCInfo();
 
 	int queryAllIndexPressInfo();
+
+	int getUserQuoteLevel();
 };

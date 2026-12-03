@@ -2,7 +2,7 @@
 
 本项目是中泰证券XTP极速交易PYTHON接口的开源实现，供客户在量化交易中使用PYTHON接口快速接入XTP系统。中泰证券XTP是为股票交易而生的极速交易系统，为投资者提供极速交易、极速行情、Level2行情。
 
-本次python封装的SDK对应交易API为xtp3.0版本2.2.51.1，以及行情API为xtp pro版本1.3.0，支持windows、linux平台运行。
+本次python封装的SDK对应交易API为xtp3.0版本2.2.51.1，以及行情API为xtp pro版本1.3.2，支持windows、linux平台运行。
 
 请先到中泰证券xtp官方网站申请测试账号 https://xtp.zts.com.cn 及测试环境的连接ip、端口等信息。
 
@@ -24,4 +24,6 @@ python版本api封装使用的Visual Studio 2015，如果本地安装的vs是较
 
   因此所有封装后的python接口方法使用和功能都可以参见xtp系统api的接口方法。请在xtpx_quote_api.h、xtp_trader_api.h两个头文件中了解各个接口的使用及功能。
 
-1. python版本的sdk包，请在git下使用clone下载：https://github.com/ztsec/xtp_api_python.git。
+5.etc文件夹里的quote_config.ini是行情配置文件模板，行情login之前先调用接口setConfigFile()设置配置文件quote_config.ini。参数意义请参考官网文档说明：https://xtp.zts.com.cn/docs/xtppro-api/
+
+6.python版本的sdk包，请在git下使用clone下载：https://github.com/ztsec/xtp_api_python.git。

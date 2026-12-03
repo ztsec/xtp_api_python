@@ -2857,6 +2857,12 @@ int QuoteApi::queryAllIndexPressInfo()
 	return ret;
 }
 
+int QuoteApi::getUserQuoteLevel()
+{
+	int ret = api->GetUserQuoteLevel();
+	return ret;
+}
+
 ///-------------------------------------------------------------------------------------
 ///Boost.Python·â×°
 ///-------------------------------------------------------------------------------------
@@ -3359,6 +3365,7 @@ BOOST_PYTHON_MODULE(vnxtpxquote)
 		.def("requestRebuildQuote", &QuoteApiWrap::requestRebuildQuote)
 		.def("queryAllHKCInfo", &QuoteApiWrap::queryAllHKCInfo)
 		.def("queryAllIndexPressInfo", &QuoteApiWrap::queryAllIndexPressInfo)
+		.def("getUserQuoteLevel", &QuoteApiWrap::getUserQuoteLevel)
 
 
 		.def("onDisconnected", pure_virtual(&QuoteApiWrap::onDisconnected))

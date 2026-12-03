@@ -4245,13 +4245,13 @@ uint64_t TraderApi::insertOrder(dict req, uint64_t sessionid)
 	getUint64(req, "order_xtp_id", &myreq.order_xtp_id);
 	getInt64(req, "quantity", &myreq.quantity);
 
-	int price_type;
-	int side;
-	int position_effect;
-	int reserved1;
-	int reserved2;
-	int market;
-	int business_type;
+	int price_type = 0;
+	int side = 0;
+	int position_effect = 0;
+	int reserved1 = 0;
+	int reserved2 = 0;
+	int market = 0;
+	int business_type = 0;
 	getInt(req, "price_type", &price_type);
 	getInt(req, "side", &side);
 	getInt(req, "position_effect", &position_effect);
@@ -4282,13 +4282,13 @@ uint64_t TraderApi::insertOrderExtra(dict req, uint64_t session_id)
 	getUint64(req, "order_xtp_id", &myreq.order_xtp_id);
 	getInt64(req, "quantity", &myreq.quantity);
 
-	int price_type;
-	int side;
-	int position_effect;
-	int reserved1;
-	int reserved2;
-	int market;
-	int business_type;
+	int price_type = 0;
+	int side = 0;
+	int position_effect = 0;
+	int reserved1 = 0;
+	int reserved2 = 0;
+	int market = 0;
+	int business_type = 0;
 	getInt(req, "price_type", &price_type);
 	getInt(req, "side", &side);
 	getInt(req, "position_effect", &position_effect);

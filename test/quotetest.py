@@ -1013,6 +1013,13 @@ if __name__ == '__main__':
     #@return 返回api发行版本号
     getApiVersion = api.getApiVersion()
     printFuncName("getApiVersion", getApiVersion)
+    
+    
+    #获取用户的行情权限
+    #@return 用户的行情权限，1-level1，2-level2
+    #@remark 仅在用户使用UDP登录成功后有效，如果没有登录成功或者使用的是TCP方式，返回的始终是Level1权限
+    getUserQuoteLevel = api.getUserQuoteLevel()
+    printFuncName("getUserQuoteLevel", getUserQuoteLevel)
 
     tickerList = [{'ticker':'000001'},{'ticker':'000002'},{'ticker':'000004'}]
     count = 3

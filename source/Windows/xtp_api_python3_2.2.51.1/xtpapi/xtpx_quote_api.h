@@ -510,6 +510,10 @@ namespace XTPX {
 			///@return 发送查询请求是否成功，“0”表示发送查询请求成功，非“0”表示发送查询请求不成功
 			virtual int QueryAllIndexPressInfo() = 0;
 
+			///获取用户的行情权限
+			///@return 用户的行情权限，1-level1，2-level2
+			///@remark 仅在用户使用UDP登录成功后有效，如果没有登录成功或者使用的是TCP方式，返回的始终是Level1权限
+			virtual int GetUserQuoteLevel() = 0;
 
 		protected:
 			~QuoteApi() {};
